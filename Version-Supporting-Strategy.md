@@ -30,3 +30,11 @@ The table below lists every supported combination along with its current status
 | [1.21.4-forge](https://github.com/TeamOpenIndustry/UniversalModCore/tree/1.21.4-forge)       | Planned           | ![Universal Mod Core 1.21.4-forge](https://github.com/TeamOpenIndustry/UniversalModCore/actions/workflows/build.yml/badge.svg?branch=1.21.4-forge)               |
 | [1.21.4-neoforge](https://github.com/TeamOpenIndustry/UniversalModCore/tree/1.21.4-neoforge) | Planned           | ![Universal Mod Core 1.21.4-neoforge](https://github.com/TeamOpenIndustry/UniversalModCore/actions/workflows/build.yml/badge.svg?branch=1.21.4-neoforge)         |
 | [1.21.4-fabric](https://github.com/TeamOpenIndustry/UniversalModCore/tree/1.21.4-fabric)     | Not planned       | ![Universal Mod Core 1.21.4-fabric](https://github.com/TeamOpenIndustry/UniversalModCore/actions/workflows/build.yml/badge.svg?branch=1.21.4-fabric)             |
+
+Here’s a small-print legend for the statuses used in the table:
+
+> **Maintained** – Actively supported with updates and bug fixes.  
+> **Unmaintained** – No longer actively maintained; may still receive occasional critical fixes.  
+> **End of Life** – Reached end of support; no further updates will be provided.  
+> **Planned** – Support is scheduled but not yet implemented.  
+> **Not planned** – No current plans to support this combination. (mainly due to the lack of Fabric developers).
