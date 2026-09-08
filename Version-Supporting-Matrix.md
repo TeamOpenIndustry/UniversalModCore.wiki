@@ -30,6 +30,9 @@ The table below lists every supported combination along with its current status
 | [1.21.4-forge](https://github.com/TeamOpenIndustry/UniversalModCore/tree/1.21.4-forge)       | Help Wanted       | ![Universal Mod Core 1.21.4-forge](https://github.com/TeamOpenIndustry/UniversalModCore/actions/workflows/build.yml/badge.svg?branch=1.21.4-forge)       |
 | [1.21.4-neoforge](https://github.com/TeamOpenIndustry/UniversalModCore/tree/1.21.4-neoforge) | Latest            | ![Universal Mod Core 1.21.4-neoforge](https://github.com/TeamOpenIndustry/UniversalModCore/actions/workflows/build.yml/badge.svg?branch=1.21.4-neoforge) |
 | [1.21.4-fabric](https://github.com/TeamOpenIndustry/UniversalModCore/tree/1.21.4-fabric)     | Help Wanted       | ![Universal Mod Core 1.21.4-fabric](https://github.com/TeamOpenIndustry/UniversalModCore/actions/workflows/build.yml/badge.svg?branch=1.21.4-fabric)     |
+| [1.21.8-forge](https://github.com/TeamOpenIndustry/UniversalModCore/tree/1.21.8-forge)       | Help Wanted       | ![Universal Mod Core 1.21.8-forge](https://github.com/TeamOpenIndustry/UniversalModCore/actions/workflows/build.yml/badge.svg?branch=1.21.8-forge)       |
+| [1.21.8-neoforge](https://github.com/TeamOpenIndustry/UniversalModCore/tree/1.21.8-neoforge) | Latest            | ![Universal Mod Core 1.21.8-neoforge](https://github.com/TeamOpenIndustry/UniversalModCore/actions/workflows/build.yml/badge.svg?branch=1.21.8-neoforge) |
+| [1.21.8-fabric](https://github.com/TeamOpenIndustry/UniversalModCore/tree/1.21.8-fabric)     | Help Wanted       | ![Universal Mod Core 1.21.8-fabric](https://github.com/TeamOpenIndustry/UniversalModCore/actions/workflows/build.yml/badge.svg?branch=1.21.8-fabric)     |
 
 We keep one LTS branch per major Minecraft version and (try to) chase the newest stable as Latest. Everything else eventually hits end-of-life. 
 
